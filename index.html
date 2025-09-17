@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Arigela Bhavana Satya — Personal Website</title>
+  <meta name="description" content="Portfolio & resume site for Arigela Bhavana Satya" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --accent: #2563eb;
+      --muted: #6b7280;
+      --bg: #0f172a;
+      --card: #0b1220;
+      --glass: rgba(255,255,255,0.03);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;color:#e6eef8;background:linear-gradient(180deg,#071029 0%, #071b2b 100%);}
+    .container{max-width:1000px;margin:40px auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;gap:12px;align-items:center}
+    .avatar{width:72px;height:72px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#7c3aed);display:flex;align-items:center;justify-content:center;font-weight:700;color:white;font-size:22px}
+    nav a{color:rgba(230,238,248,0.9);text-decoration:none;margin-left:18px;font-weight:600}
+    .hero{display:grid;grid-template-columns:1fr 340px;gap:24px;margin-top:28px;align-items:start}
+    .card{background:var(--card);padding:22px;border-radius:12px;box-shadow:0 6px 18px rgba(2,6,23,0.6);}
+    h1{margin:0;font-size:28px}
+    p.lead{color:var(--muted);margin-top:8px}
+    .cta{margin-top:14px}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;background:var(--accent);color:white;font-weight:700;text-decoration:none}
+    .mutebtn{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted);padding:8px 12px;border-radius:10px}
+    .skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+    .skill{background:var(--glass);padding:8px 10px;border-radius:999px;color:var(--muted);font-weight:600}
+    .section{margin-top:18px}
+    h2{margin:0 0 8px 0;font-size:18px}
+    ul{padding-left:18px;margin:8px 0;color:var(--muted)}
+    .right .contact-item{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+    .education-item{margin-bottom:12px}
+    footer{margin-top:28px;text-align:center;color:var(--muted);font-size:14px}
+    /* responsive */
+    @media (max-width:880px){
+      .hero{grid-template-columns:1fr;}
+      .avatar{width:56px;height:56px;font-size:18px}
+    }
+    /* small utilities */
+    .meta{color:var(--muted);font-size:13px}
+    .contact-card{display:flex;flex-direction:column;gap:8px}
+    .label{font-size:12px;color:var(--muted);}
+    code{background:rgba(255,255,255,0.03);padding:4px 6px;border-radius:6px;color:#cfe7ff}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="avatar">AB</div>
+        <div>
+          <div style="font-weight:800">ARIGELA BHAVANA SATYA</div>
+          <div class="meta">BCA student • Aspiring software/IT professional</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main class="hero">
+      <section class="card left">
+        <h1>Hello — I'm Bhavana 👋</h1>
+        <p class="lead">A motivated BCA student from Konaseema district, Andhra Pradesh. I enjoy learning programming (C) and using MS Office. I'm currently pursuing my degree and looking for opportunities to learn and contribute.</p>
+
+        <div class="section">
+          <h2 id="about">About</h2>
+          <p class="meta">I aim to pursue a highly challenging career where I can apply my knowledge, acquire new skills and contribute effectively to the organization.</p>
+        </div>
+
+        <div class="section" id="education">
+          <h2>Education</h2>
+          <div class="education-item card" style="padding:12px;background:rgba(255,255,255,0.02)">
+            <strong>BCA</strong><div class="meta">Adikavi Nannaya University — Aditya Degree College, Amalapuram — Pursuing (CGPA: 6.8 till 1st sem)</div>
+          </div>
+          <div class="education-item card" style="padding:12px;background:rgba(255,255,255,0.02)">
+            <strong>Intermediate (B.i.p.c)</strong><div class="meta">Board of Intermediate Education — Sri Chaitanya Junior College, Amalapuram — 2023 — 68.1%</div>
+          </div>
+          <div class="education-item card" style="padding:12px;background:rgba(255,255,255,0.02)">
+            <strong>SSC</strong><div class="meta">Board of Secondary Education — Aditya English Medium School, Amalapuram — June 2021 — 97%</div>
+          </div>
+        </div>
+
+        <div class="section" id="skills">
+          <h2>Skills & Hobbies</h2>
+          <div class="skills">
+            <span class="skill">C Language</span>
+            <span class="skill">MS Office</span>
+            <span class="skill">Problem Solving</span>
+            <span class="skill">Teamwork</span>
+          </div>
+
+          <div style="margin-top:12px">
+            <div class="label">Hobbies</div>
+            <ul>
+              <li>Listening to music</li>
+              <li>Gardening</li>
+            </ul>
+          </div>
+        </div>
+
+      </section>
+
+      <aside class="card right">
+        <div class="contact-card">
+          <h2>Contact</h2>
+          <div class="contact-item">
+            <div class="label">Email</div>
+            <div><a class="mutebtn" href="mailto:arigelabhavanasatya@gmail.com">arigelabhavanasatya@gmail.com</a></div>
+          </div>
+          <div class="contact-item">
+            <div class="label">Phone</div>
+            <div><a class="mutebtn" href="tel:+919704151887">+91 97041 51887</a></div>
+          </div>
+
+          <div class="section">
+            <h2>Personal Profile</h2>
+            <div class="meta">DOB: 26/08/2004</div>
+            <div class="meta">Languages: Telugu, English</div>
+            <div class="meta">Nationality: Indian</div>
+            <div class="meta">Marital Status: Unmarried</div>
+          </div>
+
+          <div class="section">
+            <h2>Address</h2>
+            <div class="meta">DNO:4-199 Pedha Garuvu, Near Durga Matha Temple, Gangalakuru, Dr. B.R. Ambedkar Konaseema District, Andhra Pradesh — PIN 533201</div>
+          </div>
+
+          <div class="section">
+            <h2>Quick Actions</h2>
+            <a class="btn" href="#contact">Download CV</a>
+            <a class="mutebtn" style="margin-left:8px" href="#skills">View Skills</a>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      © <span id="year"></span> Arigela Bhavana Satya — Built with ❤️
+    </footer>
+  </div>
+
+  <script>
+    // small interactive bits
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Smooth scroll for anchors
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', function(e){
+        const target = document.querySelector(this.getAttribute('href'));
+        if(target){
+          e.preventDefault();
+          target.scrollIntoView({behavior:'smooth',block:'start'});
+        }
+      });
+    });
+  </script>
+</body>
+</html>
